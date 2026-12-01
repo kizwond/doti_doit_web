@@ -8,7 +8,7 @@ const e = (s) =>
       ],
   );
 const arrow = '<span aria-hidden="true">→</span>';
-const brand = '<span class="wordmark" aria-hidden="true"><img src="/assets/motidoit-wordmark.svg?v=0d7198e99ff6" width="365" height="83" alt=""></span>';
+const brand = '<span class="wordmark" aria-hidden="true"><img src="/assets/motidoit-wordmark.svg?v=d16ab4b32cd0" width="365" height="83" alt=""></span>';
 const stylesheet = '<link rel="stylesheet" href="/styles.css?brand=ff3c7b432dfd">';
 const nav = [
   ["/missions/", "미션"],
