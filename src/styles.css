@@ -68,18 +68,12 @@ p { color: var(--muted); }
 .brand { display: inline-flex; align-items: center; flex: none; }
 .wordmark {
   display: block;
-  position: relative;
   width: 110px;
-  aspect-ratio: 2040 / 460;
-  overflow: hidden;
 }
 .wordmark img {
-  /* Match the Android crop (68, 142, 2040, 460) within the 2172 × 724 source. */
-  position: absolute;
-  left: calc(-100% * 68 / 2040);
-  top: calc(-100% * 142 / 460);
-  width: calc(100% * 2172 / 2040);
-  max-width: none;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .desktop-nav {
   display: flex;

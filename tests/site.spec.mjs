@@ -277,7 +277,7 @@ test("GitHub project path serves navigation, images, CSS and 404 recovery", asyn
         "https://kizwond.github.io/doti_doit_web/",
       );
       const wordmark = page.locator(".site-header .wordmark img");
-      await expect(wordmark).toHaveAttribute("src", "/doti_doit_web/assets/motidoit-wordmark.webp");
+      await expect(wordmark).toHaveAttribute("src", /^\/doti_doit_web\/assets\/motidoit-wordmark\.svg\?v=[a-f0-9]{12}$/);
       await wordmark.evaluate((image) => image.decode());
       const ratios = await wordmark.evaluate((image) => {
         const { width, height } = image.getBoundingClientRect();
