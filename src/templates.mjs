@@ -8,8 +8,8 @@ const e = (s) =>
       ],
   );
 const arrow = '<span aria-hidden="true">→</span>';
-const brand = '<span class="wordmark" aria-hidden="true"><img src="/assets/motidoit-wordmark.svg?v=d16ab4b32cd0" width="365" height="83" alt=""></span>';
-const stylesheet = '<link rel="stylesheet" href="/styles.css?brand=ff3c7b432dfd">';
+const brand = '<span class="wordmark" aria-hidden="true"><img src="/assets/motidoit-wordmark.svg?v=b0d28dec569f" width="365" height="83" alt=""></span>';
+const stylesheet = '<link rel="stylesheet" href="/styles.css?brand=5ed2d2a560f0">';
 const nav = [
   ["/missions/", "미션"],
   ["/routines/", "루틴"],
@@ -92,7 +92,7 @@ export function home(language) {
   </section>
   <section class="studio-start wrap" aria-labelledby="studio-start-title"><img class="studio-start-art" src="/assets/strength.png" width="512" height="512" alt="" loading="lazy"><div><img class="start-app-icon app-launcher" src="/assets/motidoit-app-icon.webp" alt="MotiDoit" width="48" height="48" loading="lazy"><p class="studio-eyebrow">나의 목표, 나의 실천</p><h2 id="studio-start-title">오늘의 작은 실천을<br>시작해 보세요.</h2><p>내가 정한 일, 내가 쌓아가는 하루.</p></div><div class="studio-start-action">${playBadge(language)}</div></section>
   <section class="wrap entry-related" id="dotimoti" aria-label="모티도티 알아보기">
-    <div class="moti-symbol"><img src="/assets/motidoti-wordmark.svg?v=ff3c7b432dfd" width="169" height="38" alt="MotiDoti" class="moti-wordmark"></div>
+    <div class="moti-symbol"><img src="/assets/motidoti-wordmark.svg?v=5ed2d2a560f0" width="169" height="38" alt="MotiDoti" class="moti-wordmark"></div>
     <div class="studio-related-copy"><h2>함께 실천하고, 서로 응원해요.</h2><p class="moti-status">새로운 모티도티를 준비하고 있어요.</p></div>
     ${link("/dotimoti/", "모티도티 알아보기")}
   </section>`;
